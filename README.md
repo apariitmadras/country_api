@@ -1,2 +1,2 @@
-![Daily Update](https://img.shields.io/badge/Last%20Update-2026--12--17-brightgreen)
+![Daily Update](https://img.shields.io/badge/Last%20Update-2026--12--18-brightgreen)
 # country_api
